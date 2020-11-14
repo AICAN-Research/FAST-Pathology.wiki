@@ -3,7 +3,7 @@ FastPathology can be used by downloading and installing the binary release from 
 ### Graphical User Interface (GUI)
 FastPathology's GUI is quite simple. On the right side, is the OpenGL window where the WSI can be visualized. On the left side, contains a task bar with some options for: Opening a WSI, choosing which WSI to visualize, deploying neural networks, choosing which results to visualize, etc...
 
-[[doc/images/fastpathology_logo.png]]
+![text](images/fastpathology_logo.png)
 
 ### Test data
 Data for testing the application can be downloaded from [here](http://folk.ntnu.no/andpeder/). It includes some pretrained models, two WSIs, and some example text pipelines. If [curl](https://curl.se/) and [tar](https://wiki.haskell.org/How_to_unpack_a_tar_file_in_Windows) is installed on the machine (works for both Ubuntu and Windows), it is now possible to download the data directly from the GUI (go to the menu bar -> Edit -> Download test data -> click "Yes" -> when finished, click "Yes" again to visualize the WSIs straight away). Then a WSI should be visualized, and on the left, there should be another two thumbnail images (in the Import section):
