@@ -1,0 +1,9 @@
+FastPathology can be used by downloading and installing the binary release from the [release page](https://github.com/SINTEFMedtek/FAST-Pathology/releases/). Installers for both Windows 10 and Ubuntu (supports both 18 and 20) is made available. As FAST has stopped supporting Ubuntu 16.*, FastPathology does not support older versions of Ubuntu. FastPathology has been tested on older version of Windows, but for various reasons it has not worked. However, making the software compatible with Windows 8 (and 7?) will be tested in the future. It is also possible to install FastPathology by building it from source. However, this is only relevant for developers.
+
+### Graphical User Interface (GUI)
+FastPathology's GUI is quite simple. On the right side, is the OpenGL window where the WSI can be visualized. On the left side, contains a task bar with some options for: Opening a WSI, choosing which WSI to visualize, deploying neural networks, choosing which results to visualize, etc...
+
+[[https://github.com/SINTEFMedtek/FAST-Pathology/tree/master/doc/images/fastpathology_logo.png]]
+
+### Test data
+Data for testing the application can be downloaded from [here](http://folk.ntnu.no/andpeder/). It includes some pretrained models, two WSIs, and some example text pipelines. If [curl](https://curl.se/) and [tar](https://wiki.haskell.org/How_to_unpack_a_tar_file_in_Windows) is installed on the machine (works for both Ubuntu and Windows), it is now possible to download the data directly from the GUI (go to the menu bar -> Edit -> Download test data -> click "Yes" -> when finished, click "Yes" again to visualize the WSIs straight away). Then a WSI should be visualized, and on the left, there should be another two thumbnail images (in the Import section):
