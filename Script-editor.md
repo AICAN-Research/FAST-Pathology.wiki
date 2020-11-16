@@ -1,0 +1,3 @@
+As it might be relevant, for the advanced user, to modify or create their own pipelines (.fpl files), a **script editor** has been added. It can be accessed from the menu bar -> Pipelines -> Pipeline Editor. However, it is possible to editor other text files using it, e.g. the model configuration text file (.txt).
+
+Information about how text pipelines work in FastPathology/FAST, how to make your own pipelines, and what each component/name mean can be found [here](https://github.com/smistad/FAST/wiki/FAST-Text-Pipelines).
