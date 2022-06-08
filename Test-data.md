@@ -1,5 +1,8 @@
-Data for testing the application can be downloaded from [here](http://folk.ntnu.no/andpeder/). It includes some pretrained models, two WSIs, and some example text pipelines. If [curl](https://curl.se/) and [tar](https://wiki.haskell.org/How_to_unpack_a_tar_file_in_Windows)(Windows) or [unzip](https://linuxize.com/post/how-to-unzip-files-in-linux/) is installed on the machine, it is possible to download the data directly from the GUI.
+WSIs for testing the application, can be downloaded from [the OpenSlide website](https://openslide.cs.cmu.edu/download/openslide-testdata/).
 
-To download the data from the GUI: Go to the menu bar -> Edit -> Download test data -> click "Yes" -> when finished, click "Yes" again to visualize the WSIs straight away. Then a WSI should be visualized, and on the left, there should be another two thumbnail images (in the Import section). It is possible to choose which WSI to visualize by clicking on the thumbnail image.
+FastPathology supports most WSI formats which OpenSlide supports. In addition, it support Olympus' CellSens VSI format.
 
-In addition, some test models will be automatically be added after the download is complete. The models can be deployed from the Process section.
+Some example pipelines and corresponding pretrained models can be downloaded when running the software the first time.
+
+When the download is done, the pipelines will be available in the Process section.
+
