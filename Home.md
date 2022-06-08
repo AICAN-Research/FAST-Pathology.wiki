@@ -4,7 +4,7 @@ FastPathology
 
 FastPathology is an open-source platform for deep learning-based research and decision support in digital pathology, created by SINTEF Medical Technology and the Norwegian University of Science and Technology (NTNU).
 
-![:)](https://github.com/SINTEFMedtek/FAST-Pathology/blob/master/data/Videos/pw_predictions.gif?raw=true)
+![:)](https://github.com/SINTEFMedtek/FAST-Pathology/blob/master/data/Videos/fp_demo_v1.gif?raw=true)
 
 Install
 -----------------------------------
