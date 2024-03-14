@@ -77,14 +77,14 @@ If you have an NVIDIA GPU on your machine you can enable high-speed inference by
 
 Features
 -----------------------------------
-The software is implemented in C++ based on [FAST](https://github.com/smistad/FAST). A wide range of features have been added to the platform and FAST to make working with Whole Slide Images (WSIs) a piece of cake!
+The software is implemented in C++ using [FAST](https://github.com/smistad/FAST). A wide range of features have been added to the platform to make working with Whole Slide Images (WSIs) a piece of cake!
 * **Graphical User Interface -** User-friendly GUI for working with WSIs without any code interaction
 * **Deep learning -** Deployment and support for multi-input/output Convolutional Neural Networks (CNNs)
 * **Visualization -** Real-time streaming of predictions on top of the WSI with low memory cost
 * **Use cases -** Patch-wise classification, low and high-resolution segmentation, and object detection are supported
 * **Inference Engines -** FAST includes a variety of different inference engines, i.e. TensorFlow CPU/CUDA (support both TF v1 and v2 models), TensorRT (UFF and ONNX), and OpenVINO (CPU/GPU/VPU)
 * **Text pipelines -** Possibility to create your own pipelines using the built-in script editor
-* **Formats -** Through OpenSlide FastPathology supports various WSI formats, as well as additional support for the CellSens VSI format through FAST
+* **Formats -** Through OpenSlide FastPathology supports various WSI formats
 
 Demos
 -----------------------------------
